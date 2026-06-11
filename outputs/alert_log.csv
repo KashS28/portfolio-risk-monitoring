@@ -1,0 +1,35 @@
+snapshot_month,metric,metric_name,current_value,rolling_mean,rolling_std,z_score,alert_level,description
+2021-11-01,payment_rate,Average Payment Rate,0.770707,0.768758,0.001269,1.536,INFO,Average Payment Rate is 1.54σ above 6-month rolling mean (0.7688). Current: 0.7707.
+2021-12-01,prime_dpd30,Prime 30-Day DPD Rate,0.131664,0.126911,0.002996,1.587,INFO,Prime 30-Day DPD Rate is 1.59σ above 6-month rolling mean (0.1269). Current: 0.1317.
+2021-12-01,payment_rate,Average Payment Rate,0.814241,0.776214,0.018669,2.037,WARNING,Average Payment Rate is 2.04σ above 6-month rolling mean (0.7762). Current: 0.8142.
+2022-01-01,dpd90_rate,90-Day Delinquency Rate,0.028727,0.030694,0.00107,-1.838,INFO,90-Day Delinquency Rate is 1.84σ below 6-month rolling mean (0.0307). Current: 0.0287.
+2022-01-01,prime_dpd30,Prime 30-Day DPD Rate,0.117949,0.125717,0.004763,-1.631,INFO,Prime 30-Day DPD Rate is 1.63σ below 6-month rolling mean (0.1257). Current: 0.1179.
+2022-01-01,subprime_dpd30,Subprime 30-Day DPD Rate,0.129655,0.141053,0.005822,-1.958,INFO,Subprime 30-Day DPD Rate is 1.96σ below 6-month rolling mean (0.1411). Current: 0.1297.
+2022-01-01,dpd30_rate,30-Day Delinquency Rate,0.125606,0.13539,0.004836,-2.023,WARNING,30-Day Delinquency Rate is 2.02σ below 6-month rolling mean (0.1354). Current: 0.1256.
+2022-01-01,dpd60_rate,60-Day Delinquency Rate,0.063859,0.069109,0.002598,-2.021,WARNING,60-Day Delinquency Rate is 2.02σ below 6-month rolling mean (0.0691). Current: 0.0639.
+2022-02-01,dpd30_rate,30-Day Delinquency Rate,0.116975,0.131879,0.008661,-1.721,INFO,30-Day Delinquency Rate is 1.72σ below 6-month rolling mean (0.1319). Current: 0.1170.
+2022-02-01,dpd60_rate,60-Day Delinquency Rate,0.058289,0.067156,0.005042,-1.758,INFO,60-Day Delinquency Rate is 1.76σ below 6-month rolling mean (0.0672). Current: 0.0583.
+2022-02-01,dpd90_rate,90-Day Delinquency Rate,0.025549,0.02978,0.002327,-1.818,INFO,90-Day Delinquency Rate is 1.82σ below 6-month rolling mean (0.0298). Current: 0.0255.
+2022-02-01,prime_dpd30,Prime 30-Day DPD Rate,0.110493,0.123357,0.007882,-1.632,INFO,Prime 30-Day DPD Rate is 1.63σ below 6-month rolling mean (0.1234). Current: 0.1105.
+2022-02-01,subprime_dpd30,Subprime 30-Day DPD Rate,0.121704,0.137131,0.009317,-1.656,INFO,Subprime 30-Day DPD Rate is 1.66σ below 6-month rolling mean (0.1371). Current: 0.1217.
+2022-07-01,dpd30_rate,30-Day Delinquency Rate,0.151196,0.131433,0.011482,1.721,INFO,30-Day Delinquency Rate is 1.72σ above 6-month rolling mean (0.1314). Current: 0.1512.
+2022-07-01,dpd60_rate,60-Day Delinquency Rate,0.074349,0.064945,0.005943,1.582,INFO,60-Day Delinquency Rate is 1.58σ above 6-month rolling mean (0.0649). Current: 0.0743.
+2022-07-01,dpd90_rate,90-Day Delinquency Rate,0.032814,0.028043,0.002784,1.713,INFO,90-Day Delinquency Rate is 1.71σ above 6-month rolling mean (0.0280). Current: 0.0328.
+2022-07-01,subprime_dpd30,Subprime 30-Day DPD Rate,0.165392,0.13745,0.015064,1.855,INFO,Subprime 30-Day DPD Rate is 1.85σ above 6-month rolling mean (0.1374). Current: 0.1654.
+2022-08-01,dpd30_rate,30-Day Delinquency Rate,0.161577,0.138867,0.014333,1.584,INFO,30-Day Delinquency Rate is 1.58σ above 6-month rolling mean (0.1389). Current: 0.1616.
+2022-08-01,dpd60_rate,60-Day Delinquency Rate,0.081882,0.068878,0.008079,1.61,INFO,60-Day Delinquency Rate is 1.61σ above 6-month rolling mean (0.0689). Current: 0.0819.
+2022-08-01,dpd90_rate,90-Day Delinquency Rate,0.036085,0.029799,0.003968,1.584,INFO,90-Day Delinquency Rate is 1.58σ above 6-month rolling mean (0.0298). Current: 0.0361.
+2022-08-01,subprime_dpd30,Subprime 30-Day DPD Rate,0.180074,0.147178,0.020667,1.592,INFO,Subprime 30-Day DPD Rate is 1.59σ above 6-month rolling mean (0.1472). Current: 0.1801.
+2022-09-01,dpd60_rate,60-Day Delinquency Rate,0.089807,0.073921,0.010245,1.551,INFO,60-Day Delinquency Rate is 1.55σ above 6-month rolling mean (0.0739). Current: 0.0898.
+2022-10-01,payment_rate,Average Payment Rate,0.771398,0.769342,0.001367,1.504,INFO,Average Payment Rate is 1.50σ above 6-month rolling mean (0.7693). Current: 0.7714.
+2022-12-01,payment_rate,Average Payment Rate,0.816877,0.777671,0.019232,2.039,WARNING,Average Payment Rate is 2.04σ above 6-month rolling mean (0.7777). Current: 0.8169.
+2023-01-01,prime_dpd30,Prime 30-Day DPD Rate,0.121692,0.130888,0.004692,-1.96,INFO,Prime 30-Day DPD Rate is 1.96σ below 6-month rolling mean (0.1309). Current: 0.1217.
+2023-02-01,dpd30_rate,30-Day Delinquency Rate,0.138415,0.16379,0.013205,-1.922,INFO,30-Day Delinquency Rate is 1.92σ below 6-month rolling mean (0.1638). Current: 0.1384.
+2023-02-01,dpd60_rate,60-Day Delinquency Rate,0.074925,0.089381,0.007602,-1.901,INFO,60-Day Delinquency Rate is 1.90σ below 6-month rolling mean (0.0894). Current: 0.0749.
+2023-02-01,dpd90_rate,90-Day Delinquency Rate,0.035521,0.041793,0.003675,-1.707,INFO,90-Day Delinquency Rate is 1.71σ below 6-month rolling mean (0.0418). Current: 0.0355.
+2023-02-01,prime_dpd30,Prime 30-Day DPD Rate,0.112567,0.127503,0.008638,-1.729,INFO,Prime 30-Day DPD Rate is 1.73σ below 6-month rolling mean (0.1275). Current: 0.1126.
+2023-02-01,subprime_dpd30,Subprime 30-Day DPD Rate,0.155248,0.187651,0.016527,-1.961,INFO,Subprime 30-Day DPD Rate is 1.96σ below 6-month rolling mean (0.1877). Current: 0.1552.
+2023-03-01,dpd90_rate,90-Day Delinquency Rate,0.032538,0.040644,0.005286,-1.534,INFO,90-Day Delinquency Rate is 1.53σ below 6-month rolling mean (0.0406). Current: 0.0325.
+2023-09-01,subprime_dpd30,Subprime 30-Day DPD Rate,0.139238,0.141815,0.001623,-1.588,INFO,Subprime 30-Day DPD Rate is 1.59σ below 6-month rolling mean (0.1418). Current: 0.1392.
+2023-11-01,prime_dpd30,Prime 30-Day DPD Rate,0.128998,0.130225,0.000751,-1.634,INFO,Prime 30-Day DPD Rate is 1.63σ below 6-month rolling mean (0.1302). Current: 0.1290.
+2023-12-01,payment_rate,Average Payment Rate,0.818502,0.779568,0.019084,2.04,WARNING,Average Payment Rate is 2.04σ above 6-month rolling mean (0.7796). Current: 0.8185.

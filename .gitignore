@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+data/raw/*.csv
+data/processed/
+outputs/monthly_reports/*.pdf
+outputs/charts/*.png
+.DS_Store
+.pytest_cache/
+*.egg-info/
